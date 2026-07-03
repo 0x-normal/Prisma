@@ -1,0 +1,14 @@
+{
+  "name": "email-assistant-genlayer",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "node scripts/deploy.mjs",
+    "receipt": "node scripts/receipt.mjs",
+    "test": "pytest -q"
+  },
+  "dependencies": {
+    "genlayer-js": "latest",
+    "dotenv": "latest"
+  }
+}
